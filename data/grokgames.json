@@ -24777,13 +24777,28 @@
       "first_seen": "2026-10-16T01:30:00.000Z",
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-15T09:59:11.000Z"
+    },
+    {
+      "id": "wonderlings",
+      "title": "Wonderlings",
+      "description": "Catch creatures and deploy both original and evolved forms in the same party. One dragon egg can unlock five dragons. Free online idle RPG. Beta progress resets at launch.",
+      "play_url": "https://i18n.koudaiclick.com/",
+      "source_url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/158",
+      "found_via": "Creator submission with screenshots and development notes on Codex and GPT-6.3 Astra",
+      "found_via_network": "github",
+      "screenshot_path": "screenshots/wonderlings.webp",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "made_with": "astra",
+      "iframe": false,
+      "iframe_block_reason": "X-Frame-Options: DENY"
     }
   ],
   "totals": {
-    "games": 434,
+    "games": 435,
     "by_made_with": {
       "opus-5.5": 260,
-      "astra": 64,
+      "astra": 65,
       "sonnet-5.5": 13,
       "uncertain": 4,
       "unknown": 89,
